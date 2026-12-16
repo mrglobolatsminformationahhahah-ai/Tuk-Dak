@@ -1,0 +1,12 @@
+{
+  "name": "tuk-dak-notes",
+  "version": "1.0.0",
+  "description": "Tuk Dak — Secure iOS-style Notes web app for unlimited users",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
